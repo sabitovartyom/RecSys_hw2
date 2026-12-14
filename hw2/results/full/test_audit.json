@@ -1,0 +1,11 @@
+{
+  "sampled_users": 2000,
+  "original_test_interactions": 252121,
+  "original_test_positive": 32038,
+  "excluded_targets_outside_catalog": 15729,
+  "excluded_targets_seen": 0,
+  "users_without_original_positive": 7,
+  "users_without_eligible_target": 93,
+  "eligible_targets": 16309,
+  "history_anchorless_users": 2
+}

@@ -1,0 +1,3 @@
+order,groups_with_observations,groups_with_eligible_targets,groups_with_positives,groups_with_both_labels,groups_without_positives,NDCG10_conditional,NDCG10_mixed_groups,NDCG10_all_targets
+relevance,5769,15117,1628,807,13715,0.8862012972126937,0.7704283914030549,0.00823680981288856
+attractiveness,5769,15117,1628,807,13715,0.8926688775070952,0.7834757528891586,0.009787356511212956

@@ -1,0 +1,14 @@
+feature,importance
+retrieval,6.518280109956406
+relevance,5.507830452232929
+attractiveness,8.933207403688742
+mean_relevance,25.57158932203565
+mean_attractiveness,8.912580883020304
+anchor_count,2.8279069166341135
+source_cf,0.0
+source_content,0.0
+item_pop,1.5268141818540057
+item_ctr,4.792486930081133
+user_cf,26.393868923561037
+profile_semantic,4.714728667794844
+history_length,4.300706209140847

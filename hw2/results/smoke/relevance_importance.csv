@@ -1,0 +1,7 @@
+feature,importance
+cf_cosine,78.25995262918754
+anchor_pop,5.614998949196198
+item_pop,1.561899187623884
+item_ctr,4.193866222635292
+title_length_diff,4.182883147614996
+content_length_diff,6.186399863742106

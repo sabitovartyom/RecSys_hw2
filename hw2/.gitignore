@@ -1,0 +1,13 @@
+data/
+cache/
+__pycache__/
+.ipynb_checkpoints/
+catboost_info/
+*.pt
+*.cbm
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.log
+results/*/recommendations.jsonl

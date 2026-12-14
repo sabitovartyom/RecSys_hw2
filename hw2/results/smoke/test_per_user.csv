@@ -1,0 +1,583 @@
+user,variant,recall10,ndcg10,recall10_all_original_targets,returned
+1,Popularity baseline,0.0,0.0,0.0,10
+1,I2I without relevance filtering,0.0,0.0,0.0,10
+1,I2I with relevance filtering,0.0,0.0,0.0,10
+1,I2I ranked by relevance,0.0,0.0,0.0,10
+1,I2I ranked by attractiveness,0.0,0.0,0.0,10
+1,I2I with final personalized ranking,0.0,0.0,0.0,10
+3,Popularity baseline,0.0,0.0,0.0,10
+3,I2I without relevance filtering,0.0,0.0,0.0,10
+3,I2I with relevance filtering,0.0,0.0,0.0,10
+3,I2I ranked by relevance,0.0,0.0,0.0,10
+3,I2I ranked by attractiveness,0.0,0.0,0.0,10
+3,I2I with final personalized ranking,0.0,0.0,0.0,10
+4,Popularity baseline,0.0,0.0,0.0,10
+4,I2I without relevance filtering,0.0,0.0,0.0,10
+4,I2I with relevance filtering,0.0,0.0,0.0,10
+4,I2I ranked by relevance,0.0,0.0,0.0,10
+4,I2I ranked by attractiveness,0.0,0.0,0.0,10
+4,I2I with final personalized ranking,0.0,0.0,0.0,10
+5,Popularity baseline,0.0,0.0,0.0,10
+5,I2I without relevance filtering,0.0,0.0,0.0,10
+5,I2I with relevance filtering,0.0,0.0,0.0,10
+5,I2I ranked by relevance,0.0,0.0,0.0,10
+5,I2I ranked by attractiveness,0.0,0.0,0.0,10
+5,I2I with final personalized ranking,0.0,0.0,0.0,10
+6,Popularity baseline,0.0,0.0,0.0,10
+6,I2I without relevance filtering,0.0,0.0,0.0,10
+6,I2I with relevance filtering,0.0,0.0,0.0,10
+6,I2I ranked by relevance,0.0,0.0,0.0,10
+6,I2I ranked by attractiveness,0.0,0.0,0.0,10
+6,I2I with final personalized ranking,0.0,0.0,0.0,10
+7,Popularity baseline,0.3333333333333333,0.14126697285982898,0.16666666666666666,10
+7,I2I without relevance filtering,0.0,0.0,0.0,10
+7,I2I with relevance filtering,0.0,0.0,0.0,10
+7,I2I ranked by relevance,0.0,0.0,0.0,10
+7,I2I ranked by attractiveness,0.0,0.0,0.0,10
+7,I2I with final personalized ranking,0.0,0.0,0.0,10
+8,Popularity baseline,0.0,0.0,0.0,10
+8,I2I without relevance filtering,0.0,0.0,0.0,10
+8,I2I with relevance filtering,0.0,0.0,0.0,10
+8,I2I ranked by relevance,0.0,0.0,0.0,10
+8,I2I ranked by attractiveness,0.0,0.0,0.0,10
+8,I2I with final personalized ranking,0.0,0.0,0.0,10
+10,Popularity baseline,0.0,0.0,0.0,10
+10,I2I without relevance filtering,0.0,0.0,0.0,10
+10,I2I with relevance filtering,0.0,0.0,0.0,10
+10,I2I ranked by relevance,0.0,0.0,0.0,10
+10,I2I ranked by attractiveness,0.0,0.0,0.0,10
+10,I2I with final personalized ranking,0.0,0.0,0.0,10
+11,Popularity baseline,1.0,0.5,0.2,10
+11,I2I without relevance filtering,0.0,0.0,0.0,10
+11,I2I with relevance filtering,0.0,0.0,0.0,10
+11,I2I ranked by relevance,0.0,0.0,0.0,10
+11,I2I ranked by attractiveness,0.0,0.0,0.0,10
+11,I2I with final personalized ranking,0.0,0.0,0.0,10
+12,Popularity baseline,0.0,0.0,0.0,10
+12,I2I without relevance filtering,0.0,0.0,0.0,0
+12,I2I with relevance filtering,0.0,0.0,0.0,0
+12,I2I ranked by relevance,0.0,0.0,0.0,0
+12,I2I ranked by attractiveness,0.0,0.0,0.0,0
+12,I2I with final personalized ranking,0.0,0.0,0.0,0
+13,Popularity baseline,0.0,0.0,0.0,10
+13,I2I without relevance filtering,0.3333333333333333,0.18154179253735267,0.0625,10
+13,I2I with relevance filtering,0.3333333333333333,0.46927872602275644,0.0625,10
+13,I2I ranked by relevance,0.0,0.0,0.0,10
+13,I2I ranked by attractiveness,0.3333333333333333,0.46927872602275644,0.0625,10
+13,I2I with final personalized ranking,0.0,0.0,0.0,10
+14,Popularity baseline,0.0,0.0,0.0,10
+14,I2I without relevance filtering,0.0,0.0,0.0,10
+14,I2I with relevance filtering,0.0,0.0,0.0,10
+14,I2I ranked by relevance,0.0,0.0,0.0,10
+14,I2I ranked by attractiveness,0.0,0.0,0.0,10
+14,I2I with final personalized ranking,0.0,0.0,0.0,10
+15,Popularity baseline,0.0,0.0,0.0,10
+15,I2I without relevance filtering,0.0,0.0,0.0,10
+15,I2I with relevance filtering,0.0,0.0,0.0,10
+15,I2I ranked by relevance,0.0,0.0,0.0,10
+15,I2I ranked by attractiveness,0.0,0.0,0.0,10
+15,I2I with final personalized ranking,0.0,0.0,0.0,10
+16,Popularity baseline,0.0,0.0,0.0,10
+16,I2I without relevance filtering,0.0,0.0,0.0,10
+16,I2I with relevance filtering,0.0,0.0,0.0,10
+16,I2I ranked by relevance,0.0,0.0,0.0,10
+16,I2I ranked by attractiveness,0.0,0.0,0.0,10
+16,I2I with final personalized ranking,0.0,0.0,0.0,10
+18,Popularity baseline,0.0,0.0,0.0,10
+18,I2I without relevance filtering,0.0,0.0,0.0,10
+18,I2I with relevance filtering,0.0,0.0,0.0,10
+18,I2I ranked by relevance,0.0,0.0,0.0,10
+18,I2I ranked by attractiveness,0.0,0.0,0.0,10
+18,I2I with final personalized ranking,0.0,0.0,0.0,10
+19,Popularity baseline,0.0,0.0,0.0,10
+19,I2I without relevance filtering,0.0,0.0,0.0,10
+19,I2I with relevance filtering,0.0,0.0,0.0,10
+19,I2I ranked by relevance,0.0,0.0,0.0,10
+19,I2I ranked by attractiveness,0.0,0.0,0.0,10
+19,I2I with final personalized ranking,0.0,0.0,0.0,10
+20,Popularity baseline,0.0,0.0,0.0,10
+20,I2I without relevance filtering,0.0,0.0,0.0,10
+20,I2I with relevance filtering,0.0,0.0,0.0,10
+20,I2I ranked by relevance,0.0,0.0,0.0,10
+20,I2I ranked by attractiveness,0.0,0.0,0.0,10
+20,I2I with final personalized ranking,0.0,0.0,0.0,10
+21,Popularity baseline,0.0,0.0,0.0,10
+21,I2I without relevance filtering,0.0,0.0,0.0,10
+21,I2I with relevance filtering,0.0,0.0,0.0,10
+21,I2I ranked by relevance,0.0,0.0,0.0,10
+21,I2I ranked by attractiveness,0.0,0.0,0.0,10
+21,I2I with final personalized ranking,0.0,0.0,0.0,10
+22,Popularity baseline,0.0,0.0,0.0,10
+22,I2I without relevance filtering,0.0,0.0,0.0,10
+22,I2I with relevance filtering,0.0,0.0,0.0,10
+22,I2I ranked by relevance,0.0,0.0,0.0,10
+22,I2I ranked by attractiveness,0.0,0.0,0.0,10
+22,I2I with final personalized ranking,0.0,0.0,0.0,10
+23,Popularity baseline,0.0,0.0,0.0,10
+23,I2I without relevance filtering,0.0,0.0,0.0,10
+23,I2I with relevance filtering,0.0,0.0,0.0,10
+23,I2I ranked by relevance,0.0,0.0,0.0,10
+23,I2I ranked by attractiveness,0.0,0.0,0.0,10
+23,I2I with final personalized ranking,0.0,0.0,0.0,10
+25,Popularity baseline,0.0,0.0,0.0,10
+25,I2I without relevance filtering,0.0,0.0,0.0,10
+25,I2I with relevance filtering,0.0,0.0,0.0,10
+25,I2I ranked by relevance,0.0,0.0,0.0,10
+25,I2I ranked by attractiveness,0.0,0.0,0.0,10
+25,I2I with final personalized ranking,0.0,0.0,0.0,10
+26,Popularity baseline,0.0,0.0,0.0,10
+26,I2I without relevance filtering,0.0,0.0,0.0,10
+26,I2I with relevance filtering,0.0,0.0,0.0,10
+26,I2I ranked by relevance,0.0,0.0,0.0,10
+26,I2I ranked by attractiveness,0.0,0.0,0.0,10
+26,I2I with final personalized ranking,0.0,0.0,0.0,10
+27,Popularity baseline,0.0,0.0,0.0,10
+27,I2I without relevance filtering,0.0,0.0,0.0,10
+27,I2I with relevance filtering,0.0,0.0,0.0,10
+27,I2I ranked by relevance,0.0,0.0,0.0,10
+27,I2I ranked by attractiveness,0.0,0.0,0.0,10
+27,I2I with final personalized ranking,0.0,0.0,0.0,10
+30,Popularity baseline,0.0,0.0,0.0,10
+30,I2I without relevance filtering,0.0,0.0,0.0,10
+30,I2I with relevance filtering,0.0,0.0,0.0,10
+30,I2I ranked by relevance,0.0,0.0,0.0,10
+30,I2I ranked by attractiveness,0.0,0.0,0.0,10
+30,I2I with final personalized ranking,0.0,0.0,0.0,10
+31,Popularity baseline,0.0,0.0,0.0,10
+31,I2I without relevance filtering,0.0,0.0,0.0,10
+31,I2I with relevance filtering,0.0,0.0,0.0,10
+31,I2I ranked by relevance,0.0,0.0,0.0,10
+31,I2I ranked by attractiveness,0.0,0.0,0.0,10
+31,I2I with final personalized ranking,0.0,0.0,0.0,10
+32,Popularity baseline,0.0,0.0,0.0,10
+32,I2I without relevance filtering,0.0,0.0,0.0,10
+32,I2I with relevance filtering,0.0,0.0,0.0,10
+32,I2I ranked by relevance,0.16666666666666666,0.09546043308946733,0.07692307692307693,10
+32,I2I ranked by attractiveness,0.16666666666666666,0.13032376591037062,0.07692307692307693,10
+32,I2I with final personalized ranking,0.16666666666666666,0.30260241349881345,0.07692307692307693,10
+33,Popularity baseline,0.0,0.0,0.0,10
+33,I2I without relevance filtering,0.0,0.0,0.0,10
+33,I2I with relevance filtering,0.0,0.0,0.0,10
+33,I2I ranked by relevance,0.0,0.0,0.0,10
+33,I2I ranked by attractiveness,0.0,0.0,0.0,10
+33,I2I with final personalized ranking,0.0,0.0,0.0,10
+35,Popularity baseline,0.0,0.0,0.0,10
+35,I2I without relevance filtering,0.0,0.0,0.0,10
+35,I2I with relevance filtering,0.0,0.0,0.0,10
+35,I2I ranked by relevance,0.0,0.0,0.0,10
+35,I2I ranked by attractiveness,0.0,0.0,0.0,10
+35,I2I with final personalized ranking,0.0,0.0,0.0,10
+36,Popularity baseline,0.0,0.0,0.0,10
+36,I2I without relevance filtering,0.0,0.0,0.0,10
+36,I2I with relevance filtering,0.0,0.0,0.0,10
+36,I2I ranked by relevance,0.0,0.0,0.0,10
+36,I2I ranked by attractiveness,0.0,0.0,0.0,10
+36,I2I with final personalized ranking,0.0,0.0,0.0,10
+37,Popularity baseline,0.0,0.0,0.0,10
+37,I2I without relevance filtering,0.0,0.0,0.0,10
+37,I2I with relevance filtering,0.0,0.0,0.0,10
+37,I2I ranked by relevance,0.0,0.0,0.0,10
+37,I2I ranked by attractiveness,0.0,0.0,0.0,10
+37,I2I with final personalized ranking,0.0,0.0,0.0,10
+39,Popularity baseline,0.0,0.0,0.0,10
+39,I2I without relevance filtering,0.0,0.0,0.0,10
+39,I2I with relevance filtering,0.0,0.0,0.0,10
+39,I2I ranked by relevance,0.0,0.0,0.0,10
+39,I2I ranked by attractiveness,0.0,0.0,0.0,10
+39,I2I with final personalized ranking,0.0,0.0,0.0,10
+40,Popularity baseline,0.0,0.0,0.0,10
+40,I2I without relevance filtering,0.0,0.0,0.0,10
+40,I2I with relevance filtering,0.0,0.0,0.0,10
+40,I2I ranked by relevance,0.0,0.0,0.0,10
+40,I2I ranked by attractiveness,0.0,0.0,0.0,10
+40,I2I with final personalized ranking,0.0,0.0,0.0,10
+42,Popularity baseline,0.0,0.0,0.0,10
+42,I2I without relevance filtering,0.0,0.0,0.0,10
+42,I2I with relevance filtering,0.0,0.0,0.0,10
+42,I2I ranked by relevance,0.0,0.0,0.0,10
+42,I2I ranked by attractiveness,0.0,0.0,0.0,10
+42,I2I with final personalized ranking,0.0,0.0,0.0,10
+43,Popularity baseline,0.0,0.0,0.0,10
+43,I2I without relevance filtering,0.0,0.0,0.0,10
+43,I2I with relevance filtering,0.3333333333333333,0.15642624200758548,0.16666666666666666,10
+43,I2I ranked by relevance,0.0,0.0,0.0,10
+43,I2I ranked by attractiveness,0.3333333333333333,0.1480409554829326,0.16666666666666666,10
+43,I2I with final personalized ranking,0.0,0.0,0.0,10
+44,Popularity baseline,0.0,0.0,0.0,10
+44,I2I without relevance filtering,0.0,0.0,0.0,10
+44,I2I with relevance filtering,0.0,0.0,0.0,10
+44,I2I ranked by relevance,0.0,0.0,0.0,10
+44,I2I ranked by attractiveness,0.0,0.0,0.0,10
+44,I2I with final personalized ranking,0.0,0.0,0.0,10
+45,Popularity baseline,0.0,0.0,0.0,10
+45,I2I without relevance filtering,0.0,0.0,0.0,10
+45,I2I with relevance filtering,0.0,0.0,0.0,10
+45,I2I ranked by relevance,0.0,0.0,0.0,10
+45,I2I ranked by attractiveness,0.0,0.0,0.0,10
+45,I2I with final personalized ranking,0.0,0.0,0.0,10
+46,Popularity baseline,0.0,0.0,0.0,10
+46,I2I without relevance filtering,0.0,0.0,0.0,10
+46,I2I with relevance filtering,0.0,0.0,0.0,10
+46,I2I ranked by relevance,0.0,0.0,0.0,10
+46,I2I ranked by attractiveness,0.0,0.0,0.0,10
+46,I2I with final personalized ranking,0.0,0.0,0.0,10
+47,Popularity baseline,0.0,0.0,0.0,10
+47,I2I without relevance filtering,0.0,0.0,0.0,10
+47,I2I with relevance filtering,0.0,0.0,0.0,10
+47,I2I ranked by relevance,0.0,0.0,0.0,10
+47,I2I ranked by attractiveness,0.0,0.0,0.0,10
+47,I2I with final personalized ranking,0.0,0.0,0.0,10
+49,Popularity baseline,0.0,0.0,0.0,10
+49,I2I without relevance filtering,0.0,0.0,0.0,10
+49,I2I with relevance filtering,0.0,0.0,0.0,10
+49,I2I ranked by relevance,0.0,0.0,0.0,10
+49,I2I ranked by attractiveness,0.0,0.0,0.0,10
+49,I2I with final personalized ranking,0.0,0.0,0.0,10
+50,Popularity baseline,0.0,0.0,0.0,10
+50,I2I without relevance filtering,0.0,0.0,0.0,10
+50,I2I with relevance filtering,0.0,0.0,0.0,10
+50,I2I ranked by relevance,0.0,0.0,0.0,10
+50,I2I ranked by attractiveness,0.0,0.0,0.0,10
+50,I2I with final personalized ranking,0.0,0.0,0.0,10
+51,Popularity baseline,0.0,0.0,0.0,10
+51,I2I without relevance filtering,0.0,0.0,0.0,10
+51,I2I with relevance filtering,0.0,0.0,0.0,10
+51,I2I ranked by relevance,0.0,0.0,0.0,10
+51,I2I ranked by attractiveness,0.0,0.0,0.0,10
+51,I2I with final personalized ranking,0.0,0.0,0.0,10
+52,Popularity baseline,0.0,0.0,0.0,10
+52,I2I without relevance filtering,0.0,0.0,0.0,10
+52,I2I with relevance filtering,0.0,0.0,0.0,8
+52,I2I ranked by relevance,0.0,0.0,0.0,8
+52,I2I ranked by attractiveness,0.0,0.0,0.0,8
+52,I2I with final personalized ranking,0.0,0.0,0.0,8
+53,Popularity baseline,0.0,0.0,0.0,10
+53,I2I without relevance filtering,0.0,0.0,0.0,10
+53,I2I with relevance filtering,0.0,0.0,0.0,10
+53,I2I ranked by relevance,0.0,0.0,0.0,10
+53,I2I ranked by attractiveness,0.0,0.0,0.0,10
+53,I2I with final personalized ranking,0.0,0.0,0.0,10
+54,Popularity baseline,0.0,0.0,0.0,10
+54,I2I without relevance filtering,0.0,0.0,0.0,10
+54,I2I with relevance filtering,0.0,0.0,0.0,10
+54,I2I ranked by relevance,0.0,0.0,0.0,10
+54,I2I ranked by attractiveness,0.0,0.0,0.0,10
+54,I2I with final personalized ranking,0.0,0.0,0.0,10
+56,Popularity baseline,0.5,0.21840743681816419,0.125,10
+56,I2I without relevance filtering,0.0,0.0,0.0,10
+56,I2I with relevance filtering,0.0,0.0,0.0,10
+56,I2I ranked by relevance,0.0,0.0,0.0,10
+56,I2I ranked by attractiveness,0.0,0.0,0.0,10
+56,I2I with final personalized ranking,0.0,0.0,0.0,10
+57,Popularity baseline,0.0,0.0,0.0,10
+57,I2I without relevance filtering,0.0,0.0,0.0,10
+57,I2I with relevance filtering,0.0,0.0,0.0,10
+57,I2I ranked by relevance,0.0,0.0,0.0,10
+57,I2I ranked by attractiveness,0.0,0.0,0.0,10
+57,I2I with final personalized ranking,0.0,0.0,0.0,10
+58,Popularity baseline,0.0,0.0,0.0,10
+58,I2I without relevance filtering,0.0,0.0,0.0,10
+58,I2I with relevance filtering,0.0,0.0,0.0,10
+58,I2I ranked by relevance,0.0,0.0,0.0,10
+58,I2I ranked by attractiveness,0.0,0.0,0.0,10
+58,I2I with final personalized ranking,0.0,0.0,0.0,10
+59,Popularity baseline,0.0,0.0,0.0,10
+59,I2I without relevance filtering,0.0,0.0,0.0,10
+59,I2I with relevance filtering,0.0,0.0,0.0,10
+59,I2I ranked by relevance,0.0,0.0,0.0,10
+59,I2I ranked by attractiveness,0.0,0.0,0.0,10
+59,I2I with final personalized ranking,0.0,0.0,0.0,10
+60,Popularity baseline,0.0,0.0,0.0,10
+60,I2I without relevance filtering,0.0,0.0,0.0,10
+60,I2I with relevance filtering,0.0,0.0,0.0,10
+60,I2I ranked by relevance,0.0,0.0,0.0,10
+60,I2I ranked by attractiveness,0.0,0.0,0.0,10
+60,I2I with final personalized ranking,0.0,0.0,0.0,10
+61,Popularity baseline,0.0,0.0,0.0,10
+61,I2I without relevance filtering,0.0,0.0,0.0,10
+61,I2I with relevance filtering,0.0,0.0,0.0,10
+61,I2I ranked by relevance,0.0,0.0,0.0,10
+61,I2I ranked by attractiveness,0.0,0.0,0.0,10
+61,I2I with final personalized ranking,0.0,0.0,0.0,10
+63,Popularity baseline,0.0,0.0,0.0,10
+63,I2I without relevance filtering,0.0,0.0,0.0,10
+63,I2I with relevance filtering,0.0,0.0,0.0,10
+63,I2I ranked by relevance,0.0,0.0,0.0,10
+63,I2I ranked by attractiveness,0.0,0.0,0.0,10
+63,I2I with final personalized ranking,0.0,0.0,0.0,10
+64,Popularity baseline,0.0,0.0,0.0,10
+64,I2I without relevance filtering,0.0,0.0,0.0,10
+64,I2I with relevance filtering,0.0,0.0,0.0,10
+64,I2I ranked by relevance,0.0,0.0,0.0,10
+64,I2I ranked by attractiveness,0.0,0.0,0.0,10
+64,I2I with final personalized ranking,0.0,0.0,0.0,10
+65,Popularity baseline,0.0,0.0,0.0,10
+65,I2I without relevance filtering,0.5,0.17723928678404774,0.09090909090909091,10
+65,I2I with relevance filtering,0.5,0.3065735963827292,0.09090909090909091,10
+65,I2I ranked by relevance,0.0,0.0,0.0,10
+65,I2I ranked by attractiveness,0.0,0.0,0.0,10
+65,I2I with final personalized ranking,0.0,0.0,0.0,10
+66,Popularity baseline,0.0,0.0,0.0,10
+66,I2I without relevance filtering,0.0,0.0,0.0,10
+66,I2I with relevance filtering,0.0,0.0,0.0,10
+66,I2I ranked by relevance,0.0,0.0,0.0,10
+66,I2I ranked by attractiveness,0.0,0.0,0.0,10
+66,I2I with final personalized ranking,0.0,0.0,0.0,10
+67,Popularity baseline,0.0,0.0,0.0,10
+67,I2I without relevance filtering,0.0,0.0,0.0,10
+67,I2I with relevance filtering,0.0,0.0,0.0,10
+67,I2I ranked by relevance,0.0,0.0,0.0,10
+67,I2I ranked by attractiveness,0.0,0.0,0.0,10
+67,I2I with final personalized ranking,0.0,0.0,0.0,10
+68,Popularity baseline,0.3333333333333333,0.1480409554829326,0.08333333333333333,10
+68,I2I without relevance filtering,0.0,0.0,0.0,10
+68,I2I with relevance filtering,0.0,0.0,0.0,10
+68,I2I ranked by relevance,0.0,0.0,0.0,10
+68,I2I ranked by attractiveness,0.3333333333333333,0.16716045496620227,0.08333333333333333,10
+68,I2I with final personalized ranking,0.0,0.0,0.0,10
+69,Popularity baseline,0.0,0.0,0.0,10
+69,I2I without relevance filtering,0.0,0.0,0.0,10
+69,I2I with relevance filtering,0.0,0.0,0.0,10
+69,I2I ranked by relevance,0.0,0.0,0.0,10
+69,I2I ranked by attractiveness,0.0,0.0,0.0,10
+69,I2I with final personalized ranking,0.0,0.0,0.0,10
+70,Popularity baseline,0.0,0.0,0.0,10
+70,I2I without relevance filtering,0.125,0.12647135138382856,0.04,10
+70,I2I with relevance filtering,0.125,0.09785159463516042,0.04,10
+70,I2I ranked by relevance,0.25,0.16045757497326923,0.08,10
+70,I2I ranked by attractiveness,0.125,0.07311683844390995,0.04,10
+70,I2I with final personalized ranking,0.0,0.0,0.0,10
+71,Popularity baseline,0.0,0.0,0.0,10
+71,I2I without relevance filtering,0.0,0.0,0.0,10
+71,I2I with relevance filtering,0.0,0.0,0.0,10
+71,I2I ranked by relevance,0.0,0.0,0.0,10
+71,I2I ranked by attractiveness,0.0,0.0,0.0,10
+71,I2I with final personalized ranking,0.0,0.0,0.0,10
+72,Popularity baseline,0.0,0.0,0.0,10
+72,I2I without relevance filtering,0.0,0.0,0.0,10
+72,I2I with relevance filtering,0.0,0.0,0.0,10
+72,I2I ranked by relevance,0.0,0.0,0.0,10
+72,I2I ranked by attractiveness,0.0,0.0,0.0,10
+72,I2I with final personalized ranking,0.0,0.0,0.0,10
+74,Popularity baseline,0.0,0.0,0.0,10
+74,I2I without relevance filtering,0.0,0.0,0.0,10
+74,I2I with relevance filtering,0.0,0.0,0.0,10
+74,I2I ranked by relevance,0.0,0.0,0.0,10
+74,I2I ranked by attractiveness,0.0,0.0,0.0,10
+74,I2I with final personalized ranking,0.0,0.0,0.0,10
+75,Popularity baseline,0.0,0.0,0.0,10
+75,I2I without relevance filtering,0.0,0.0,0.0,10
+75,I2I with relevance filtering,0.0,0.0,0.0,10
+75,I2I ranked by relevance,0.0,0.0,0.0,10
+75,I2I ranked by attractiveness,0.0,0.0,0.0,10
+75,I2I with final personalized ranking,0.0,0.0,0.0,10
+77,Popularity baseline,0.0,0.0,0.0,10
+77,I2I without relevance filtering,0.0,0.0,0.0,10
+77,I2I with relevance filtering,0.5,0.17723928678404774,0.2,10
+77,I2I ranked by relevance,0.0,0.0,0.0,10
+77,I2I ranked by attractiveness,0.5,0.18457569677956817,0.2,10
+77,I2I with final personalized ranking,0.0,0.0,0.0,10
+78,Popularity baseline,0.0,0.0,0.0,10
+78,I2I without relevance filtering,0.0,0.0,0.0,10
+78,I2I with relevance filtering,0.0,0.0,0.0,10
+78,I2I ranked by relevance,0.0,0.0,0.0,10
+78,I2I ranked by attractiveness,0.0,0.0,0.0,10
+78,I2I with final personalized ranking,0.0,0.0,0.0,10
+79,Popularity baseline,0.0,0.0,0.0,10
+79,I2I without relevance filtering,0.0,0.0,0.0,10
+79,I2I with relevance filtering,0.0,0.0,0.0,10
+79,I2I ranked by relevance,0.0,0.0,0.0,10
+79,I2I ranked by attractiveness,0.0,0.0,0.0,10
+79,I2I with final personalized ranking,0.0,0.0,0.0,10
+80,Popularity baseline,0.0,0.0,0.0,10
+80,I2I without relevance filtering,0.0,0.0,0.0,10
+80,I2I with relevance filtering,0.0,0.0,0.0,10
+80,I2I ranked by relevance,0.0,0.0,0.0,10
+80,I2I ranked by attractiveness,0.0,0.0,0.0,10
+80,I2I with final personalized ranking,0.0,0.0,0.0,10
+81,Popularity baseline,0.0,0.0,0.0,10
+81,I2I without relevance filtering,0.0,0.0,0.0,10
+81,I2I with relevance filtering,0.0,0.0,0.0,10
+81,I2I ranked by relevance,0.0,0.0,0.0,10
+81,I2I ranked by attractiveness,0.0,0.0,0.0,10
+81,I2I with final personalized ranking,0.0,0.0,0.0,10
+83,Popularity baseline,0.0,0.0,0.0,10
+83,I2I without relevance filtering,0.0,0.0,0.0,10
+83,I2I with relevance filtering,0.0,0.0,0.0,3
+83,I2I ranked by relevance,0.0,0.0,0.0,3
+83,I2I ranked by attractiveness,0.0,0.0,0.0,3
+83,I2I with final personalized ranking,0.0,0.0,0.0,3
+84,Popularity baseline,0.0,0.0,0.0,10
+84,I2I without relevance filtering,0.0,0.0,0.0,10
+84,I2I with relevance filtering,0.0,0.0,0.0,10
+84,I2I ranked by relevance,0.0,0.0,0.0,10
+84,I2I ranked by attractiveness,0.0,0.0,0.0,10
+84,I2I with final personalized ranking,0.0,0.0,0.0,10
+85,Popularity baseline,0.2,0.1208113026994942,0.05555555555555555,10
+85,I2I without relevance filtering,0.0,0.0,0.0,10
+85,I2I with relevance filtering,0.0,0.0,0.0,10
+85,I2I ranked by relevance,0.2,0.11305340175787204,0.05555555555555555,10
+85,I2I ranked by attractiveness,0.0,0.0,0.0,10
+85,I2I with final personalized ranking,0.0,0.0,0.0,10
+86,Popularity baseline,0.0,0.0,0.0,10
+86,I2I without relevance filtering,0.0,0.0,0.0,10
+86,I2I with relevance filtering,0.0,0.0,0.0,10
+86,I2I ranked by relevance,0.0,0.0,0.0,10
+86,I2I ranked by attractiveness,0.0,0.0,0.0,10
+86,I2I with final personalized ranking,0.0,0.0,0.0,10
+87,Popularity baseline,0.0,0.0,0.0,10
+87,I2I without relevance filtering,0.0,0.0,0.0,10
+87,I2I with relevance filtering,0.0,0.0,0.0,10
+87,I2I ranked by relevance,0.0,0.0,0.0,10
+87,I2I ranked by attractiveness,0.0,0.0,0.0,10
+87,I2I with final personalized ranking,0.0,0.0,0.0,10
+88,Popularity baseline,0.0,0.0,0.0,10
+88,I2I without relevance filtering,0.0,0.0,0.0,10
+88,I2I with relevance filtering,0.0,0.0,0.0,10
+88,I2I ranked by relevance,0.0,0.0,0.0,10
+88,I2I ranked by attractiveness,0.0,0.0,0.0,10
+88,I2I with final personalized ranking,0.0,0.0,0.0,10
+90,Popularity baseline,0.0,0.0,0.0,10
+90,I2I without relevance filtering,0.0,0.0,0.0,10
+90,I2I with relevance filtering,0.0,0.0,0.0,10
+90,I2I ranked by relevance,0.0,0.0,0.0,10
+90,I2I ranked by attractiveness,0.0,0.0,0.0,10
+90,I2I with final personalized ranking,0.0,0.0,0.0,10
+91,Popularity baseline,0.0,0.0,0.0,10
+91,I2I without relevance filtering,0.3333333333333333,0.3936948167222715,0.2,10
+91,I2I with relevance filtering,0.0,0.0,0.0,10
+91,I2I ranked by relevance,0.0,0.0,0.0,10
+91,I2I ranked by attractiveness,0.0,0.0,0.0,10
+91,I2I with final personalized ranking,0.0,0.0,0.0,10
+92,Popularity baseline,0.0,0.0,0.0,10
+92,I2I without relevance filtering,0.0,0.0,0.0,10
+92,I2I with relevance filtering,0.0,0.0,0.0,10
+92,I2I ranked by relevance,0.0,0.0,0.0,10
+92,I2I ranked by attractiveness,0.0,0.0,0.0,10
+92,I2I with final personalized ranking,0.0,0.0,0.0,10
+93,Popularity baseline,0.0,0.0,0.0,10
+93,I2I without relevance filtering,0.0,0.0,0.0,10
+93,I2I with relevance filtering,0.0,0.0,0.0,10
+93,I2I ranked by relevance,0.0,0.0,0.0,10
+93,I2I ranked by attractiveness,0.0,0.0,0.0,10
+93,I2I with final personalized ranking,0.0,0.0,0.0,10
+94,Popularity baseline,0.3333333333333333,0.16716045496620227,0.06666666666666667,10
+94,I2I without relevance filtering,0.0,0.0,0.0,10
+94,I2I with relevance filtering,0.0,0.0,0.0,10
+94,I2I ranked by relevance,0.0,0.0,0.0,10
+94,I2I ranked by attractiveness,0.0,0.0,0.0,10
+94,I2I with final personalized ranking,0.0,0.0,0.0,10
+95,Popularity baseline,0.0,0.0,0.0,10
+95,I2I without relevance filtering,0.0,0.0,0.0,10
+95,I2I with relevance filtering,0.0,0.0,0.0,10
+95,I2I ranked by relevance,0.0,0.0,0.0,10
+95,I2I ranked by attractiveness,0.0,0.0,0.0,10
+95,I2I with final personalized ranking,0.0,0.0,0.0,10
+96,Popularity baseline,0.0,0.0,0.0,10
+96,I2I without relevance filtering,0.0,0.0,0.0,10
+96,I2I with relevance filtering,0.0,0.0,0.0,10
+96,I2I ranked by relevance,0.0,0.0,0.0,10
+96,I2I ranked by attractiveness,0.0,0.0,0.0,10
+96,I2I with final personalized ranking,0.0,0.0,0.0,10
+97,Popularity baseline,0.0,0.0,0.0,10
+97,I2I without relevance filtering,0.0,0.0,0.0,10
+97,I2I with relevance filtering,0.0,0.0,0.0,10
+97,I2I ranked by relevance,0.0,0.0,0.0,10
+97,I2I ranked by attractiveness,0.0,0.0,0.0,10
+97,I2I with final personalized ranking,0.0,0.0,0.0,10
+98,Popularity baseline,0.0,0.0,0.0,10
+98,I2I without relevance filtering,0.0,0.0,0.0,10
+98,I2I with relevance filtering,0.0,0.0,0.0,10
+98,I2I ranked by relevance,0.0,0.0,0.0,10
+98,I2I ranked by attractiveness,0.0,0.0,0.0,10
+98,I2I with final personalized ranking,0.0,0.0,0.0,10
+99,Popularity baseline,0.0,0.0,0.0,10
+99,I2I without relevance filtering,0.0,0.0,0.0,10
+99,I2I with relevance filtering,0.0,0.0,0.0,10
+99,I2I ranked by relevance,0.0,0.0,0.0,10
+99,I2I ranked by attractiveness,0.0,0.0,0.0,10
+99,I2I with final personalized ranking,0.0,0.0,0.0,10
+100,Popularity baseline,0.0,0.0,0.0,10
+100,I2I without relevance filtering,0.0,0.0,0.0,10
+100,I2I with relevance filtering,0.0,0.0,0.0,10
+100,I2I ranked by relevance,0.0,0.0,0.0,10
+100,I2I ranked by attractiveness,0.0,0.0,0.0,10
+100,I2I with final personalized ranking,0.0,0.0,0.0,10
+101,Popularity baseline,0.0,0.0,0.0,10
+101,I2I without relevance filtering,0.0,0.0,0.0,10
+101,I2I with relevance filtering,0.0,0.0,0.0,10
+101,I2I ranked by relevance,0.0,0.0,0.0,10
+101,I2I ranked by attractiveness,0.0,0.0,0.0,10
+101,I2I with final personalized ranking,0.0,0.0,0.0,10
+102,Popularity baseline,0.0,0.0,0.0,10
+102,I2I without relevance filtering,0.0,0.0,0.0,10
+102,I2I with relevance filtering,0.0,0.0,0.0,10
+102,I2I ranked by relevance,0.0,0.0,0.0,10
+102,I2I ranked by attractiveness,0.0,0.0,0.0,10
+102,I2I with final personalized ranking,0.0,0.0,0.0,10
+104,Popularity baseline,0.0,0.0,0.0,10
+104,I2I without relevance filtering,0.0,0.0,0.0,10
+104,I2I with relevance filtering,0.0,0.0,0.0,10
+104,I2I ranked by relevance,0.0,0.0,0.0,10
+104,I2I ranked by attractiveness,0.0,0.0,0.0,10
+104,I2I with final personalized ranking,0.0,0.0,0.0,10
+105,Popularity baseline,0.0,0.0,0.0,10
+105,I2I without relevance filtering,0.0,0.0,0.0,10
+105,I2I with relevance filtering,0.0,0.0,0.0,10
+105,I2I ranked by relevance,0.0,0.0,0.0,10
+105,I2I ranked by attractiveness,0.0,0.0,0.0,10
+105,I2I with final personalized ranking,0.0,0.0,0.0,10
+106,Popularity baseline,0.0,0.0,0.0,10
+106,I2I without relevance filtering,0.0,0.0,0.0,10
+106,I2I with relevance filtering,0.0,0.0,0.0,10
+106,I2I ranked by relevance,0.0,0.0,0.0,10
+106,I2I ranked by attractiveness,0.0,0.0,0.0,10
+106,I2I with final personalized ranking,0.0,0.0,0.0,10
+108,Popularity baseline,0.0,0.0,0.0,10
+108,I2I without relevance filtering,0.0,0.0,0.0,10
+108,I2I with relevance filtering,0.0,0.0,0.0,10
+108,I2I ranked by relevance,0.0,0.0,0.0,10
+108,I2I ranked by attractiveness,0.0,0.0,0.0,10
+108,I2I with final personalized ranking,0.0,0.0,0.0,10
+109,Popularity baseline,0.0,0.0,0.0,10
+109,I2I without relevance filtering,0.0,0.0,0.0,10
+109,I2I with relevance filtering,0.0,0.0,0.0,10
+109,I2I ranked by relevance,0.0,0.0,0.0,10
+109,I2I ranked by attractiveness,0.0,0.0,0.0,10
+109,I2I with final personalized ranking,0.0,0.0,0.0,10
+110,Popularity baseline,0.25,0.16812753627111746,0.05263157894736842,10
+110,I2I without relevance filtering,0.0,0.0,0.0,10
+110,I2I with relevance filtering,0.0,0.0,0.0,10
+110,I2I ranked by relevance,0.0,0.0,0.0,10
+110,I2I ranked by attractiveness,0.0,0.0,0.0,10
+110,I2I with final personalized ranking,0.0,0.0,0.0,10
+111,Popularity baseline,0.0,0.0,0.0,10
+111,I2I without relevance filtering,0.0,0.0,0.0,10
+111,I2I with relevance filtering,0.0,0.0,0.0,10
+111,I2I ranked by relevance,0.0,0.0,0.0,10
+111,I2I ranked by attractiveness,0.0,0.0,0.0,10
+111,I2I with final personalized ranking,0.0,0.0,0.0,10
+113,Popularity baseline,0.0,0.0,0.0,10
+113,I2I without relevance filtering,0.3333333333333333,0.15642624200758548,0.058823529411764705,10
+113,I2I with relevance filtering,0.0,0.0,0.0,10
+113,I2I ranked by relevance,0.0,0.0,0.0,10
+113,I2I ranked by attractiveness,0.0,0.0,0.0,10
+113,I2I with final personalized ranking,0.0,0.0,0.0,10
+115,Popularity baseline,0.0,0.0,0.0,10
+115,I2I without relevance filtering,0.0,0.0,0.0,10
+115,I2I with relevance filtering,0.0,0.0,0.0,10
+115,I2I ranked by relevance,0.0,0.0,0.0,10
+115,I2I ranked by attractiveness,0.0,0.0,0.0,10
+115,I2I with final personalized ranking,0.0,0.0,0.0,10
+118,Popularity baseline,0.0,0.0,0.0,10
+118,I2I without relevance filtering,0.0,0.0,0.0,10
+118,I2I with relevance filtering,0.0,0.0,0.0,10
+118,I2I ranked by relevance,0.0,0.0,0.0,10
+118,I2I ranked by attractiveness,0.0,0.0,0.0,10
+118,I2I with final personalized ranking,0.0,0.0,0.0,10
+119,Popularity baseline,0.0,0.0,0.0,10
+119,I2I without relevance filtering,0.0,0.0,0.0,10
+119,I2I with relevance filtering,0.0,0.0,0.0,10
+119,I2I ranked by relevance,0.0,0.0,0.0,10
+119,I2I ranked by attractiveness,0.0,0.0,0.0,10
+119,I2I with final personalized ranking,0.0,0.0,0.0,10
